@@ -5,7 +5,6 @@
 Este proyecto demuestra cómo estructurar clases robustas en Java, utilizando atributos privados y métodos de acceso controlados para gestionar información clave como marca, modelo y precio de un vehículo.
 
 ---
-
 ## 💡 Conceptos Clave Aplicados
 
 * **Abstracción:** Representación simplificada de un objeto del mundo real (un coche) dentro del código.
@@ -13,26 +12,12 @@ Este proyecto demuestra cómo estructurar clases robustas en Java, utilizando at
 * **Validación de Datos:** Lógica de control interna en los métodos de asignación para evitar estados inconsistentes (como impedir la asignación de precios menores o iguales a cero).
 
 ---
-
-## 📂 Estructura de la Clase y Métodos
-
-* **Atributos:** `marca`, `modelo`, `precio`
-* **Constructor:** Inicializa el objeto con valores predefinidos al ser instanciado.
-* **Métodos de Acceso y Control:**
-  * `getMarca()` / `setMarca()`
-  * `getModelo()` / `setModelo()`
-  * `getPrecio()` / `setPrecio()` *(incluye validación de integridad)*
-* **`desplegarInformacion()`:** Método auxiliar para imprimir los detalles completos del vehículo formateados en consola.
-
----
-
 ## 💻 Stack Tecnológico
 
 * **Lenguaje:** Java
 * **Versión de JDK:** 8 o superior
 
 ---
-
 ## 🚀 Estructura y Uso
 
 * **`Coche/`**: Directorio que contiene el código fuente principal de la clase y su implementación en Java.
