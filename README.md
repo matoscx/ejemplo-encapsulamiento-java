@@ -1,37 +1,42 @@
-# ejemplo-encapsulamiento-java
-Implementación de Clase Coche: Fundamentos de POO en Java
+# 🚗 Ejemplo de Encapsulamiento en Java: Implementación de la Clase Coche
 
-Este repositorio contiene un ejemplo práctico de Programación Orientada a Objetos (POO) en Java. Se centra en la creación de una clase Coche que utiliza principios de encapsulamiento para gestionar atributos como marca, modelo y precio, asegurando la integridad de los datos mediante validaciones.
+> *Ejemplo práctico de Programación Orientada a Objetos (POO) en Java enfocado en la aplicación de principios de encapsulamiento y validación de datos para garantizar la integridad del estado de los objetos.*
 
-El Proyecto
+Este proyecto demuestra cómo estructurar clases robustas en Java, utilizando atributos privados y métodos de acceso controlados para gestionar información clave como marca, modelo y precio de un vehículo.
 
-El objetivo de este código es demostrar cómo se estructuran las clases en Java. La clase Coche permite instanciar objetos con propiedades específicas y garantiza que el precio no sea negativo a través de un método setter con lógica de control.
+---
 
-Conceptos Aplicados
+## 💡 Conceptos Clave Aplicados
 
-Abstracción: Representación de un objeto del mundo real (un coche) en código.
+* **Abstracción:** Representación simplificada de un objeto del mundo real (un coche) dentro del código.
+* **Encapsulamiento:** Uso estratégico de visibilidad privada en los atributos y métodos públicos (*Getters* y *Setters*) para proteger la información interna.
+* **Validación de Datos:** Lógica de control interna en los métodos de asignación para evitar estados inconsistentes (como impedir la asignación de precios menores o iguales a cero).
 
-Encapsulamiento: Uso de atributos privados y métodos públicos (Getters y Setters) para proteger el estado del objeto.
+---
 
-Validación de Datos: Control de lógica interna para evitar estados inconsistentes (como precios menores a cero).
+## 📂 Estructura de la Clase y Métodos
 
-Estructura de la Clase
+* **Atributos:** `marca`, `modelo`, `precio`
+* **Constructor:** Inicializa el objeto con valores predefinidos al ser instanciado.
+* **Métodos de Acceso y Control:**
+  * `getMarca()` / `setMarca()`
+  * `getModelo()` / `setModelo()`
+  * `getPrecio()` / `setPrecio()` *(incluye validación de integridad)*
+* **`desplegarInformacion()`:** Método auxiliar para imprimir los detalles completos del vehículo formateados en consola.
 
-Atributos: marca, modelo, precio.
+---
 
-Constructor: Inicializa el objeto con valores definidos.
+## 💻 Stack Tecnológico
 
-Métodos:
+* **Lenguaje:** Java
+* **Versión de JDK:** 8 o superior
 
-getMarca() / setMarca()
+---
 
-getModelo() / setModelo()
+## 🚀 Estructura y Uso
 
-getPrecio() / setPrecio() (Incluye validación).
+* **`Coche/`**: Directorio que contiene el código fuente principal de la clase y su implementación en Java.
+* **Instrucciones:** Clona el repositorio, abre el archivo en tu entorno de desarrollo o IDE favorito compatible con Java (como IntelliJ, Eclipse o NetBeans), compila y ejecuta para probar el comportamiento de los métodos encapsulados.
 
-desplegarInformacion(): Imprime los detalles del vehículo en consola.
-
-Tecnologías Utilizadas
-Lenguaje: Java
-
-JDK: 8 o superior
+---
+*Desarrollado como práctica fundamental de los principios de la Programación Orientada a Objetos.* ✨
